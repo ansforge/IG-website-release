@@ -7,19 +7,19 @@ function Redirect($url)
 
 $accept = $_SERVER['HTTP_ACCEPT'];
 if (strpos($accept, 'application/json+fhir') !== false)
-  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0-ballot/StructureDefinition-xdmPatientId.json2');
+  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0/StructureDefinition-xdmPatientId.json2');
 elseif (strpos($accept, 'application/fhir+json') !== false)
-  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0-ballot/StructureDefinition-xdmPatientId.json1');
+  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0/StructureDefinition-xdmPatientId.json1');
 elseif (strpos($accept, 'json') !== false)
-  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0-ballot/StructureDefinition-xdmPatientId.json');
+  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0/StructureDefinition-xdmPatientId.json');
 elseif (strpos($accept, 'application/xml+fhir') !== false)
-  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0-ballot/StructureDefinition-xdmPatientId.xml2');
+  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0/StructureDefinition-xdmPatientId.xml2');
 elseif (strpos($accept, 'application/fhir+xml') !== false)
-  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0-ballot/StructureDefinition-xdmPatientId.xml1');
+  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0/StructureDefinition-xdmPatientId.xml1');
 elseif (strpos($accept, 'html') !== false)
-  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0-ballot/StructureDefinition-xdmPatientId.html');
+  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0/StructureDefinition-xdmPatientId.html');
 else 
-  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0-ballot/StructureDefinition-xdmPatientId.xml');
+  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0/StructureDefinition-xdmPatientId.xml');
 ?>
     
 You should not be seeing this page. If you do, PHP has failed badly.

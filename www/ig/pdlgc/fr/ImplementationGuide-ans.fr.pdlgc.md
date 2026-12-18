@@ -10,11 +10,11 @@
   "id" : "ans.fr.pdlgc",
   "language" : "fr",
   "url" : "https://interop.esante.gouv.fr/ig/pdlgc/ImplementationGuide/ans.fr.pdlgc",
-  "version" : "0.1.0-ballot",
+  "version" : "0.1.0",
   "name" : "PDLGC",
   "title" : "Portabilité des Données LGC",
-  "status" : "draft",
-  "date" : "2026-10-20T16:45:13+00:00",
+  "status" : "active",
+  "date" : "2026-12-18T11:19:14+00:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "contact" : [{
     "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
@@ -42,7 +42,7 @@
     }],
     "uri" : "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
     "packageId" : "hl7.terminology.r4",
-    "version" : "7.4.0"
+    "version" : "7.5.0"
   },
   {
     "id" : "hl7ext",
@@ -52,13 +52,13 @@
     }],
     "uri" : "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
     "packageId" : "hl7.fhir.uv.extensions.r4",
-    "version" : "5.3.0"
+    "version" : "5.4.1"
   },
   {
     "id" : "ans_fr_terminologies",
     "uri" : "https://interop.esante.gouv.fr/terminologies/ImplementationGuide/ans.fr.terminologies",
     "packageId" : "ans.fr.terminologies",
-    "version" : "1.14.0"
+    "version" : "1.15.0"
   },
   {
     "id" : "ans_fr_mos",
@@ -70,7 +70,7 @@
     "id" : "hl7_fhir_uv_tools_r4",
     "uri" : "http://hl7.org/fhir/tools/ImplementationGuide/hl7.fhir.uv.tools",
     "packageId" : "hl7.fhir.uv.tools.r4",
-    "version" : "1.3.0"
+    "version" : "1.3.1"
   }],
   "definition" : {
     "extension" : [{
@@ -97,7 +97,7 @@
       },
       {
         "url" : "value",
-        "valueString" : "draft"
+        "valueString" : "trial-use"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -274,6 +274,28 @@
       {
         "url" : "value",
         "valueString" : "input/liquid"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "input/images-source"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "template/images-source"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -528,6 +550,21 @@
       "description" : "Identifiant du patient tel que connu par les interlocuteurs prenant part à l'échange. \n- Matricule INS : le matricule INS (NIR ou NIA) du patient doit être utilisé en priorité. \n- Autre identifiant : à défaut de disponibilité de l'INS, un autre identifiant (ex: IPP du système émetteur) peut être utilisé.",
       "exampleBoolean" : false,
       "groupingId" : "DataTypeIdProfile"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-JDV-TypeCode-Etendu-Portabilite.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/JDV-TypeCode-Etendu-Portabilite"
+      },
+      "name" : "JDVTypeCodeEtenduPortabilite",
+      "exampleBoolean" : false
     },
     {
       "extension" : [{
@@ -1264,108 +1301,60 @@
       "groupingId" : "LogicalModelXDM"
     }],
     "page" : {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-        "valueUrl" : "toc.html"
-      }],
       "nameUrl" : "toc.html",
       "title" : "Table of Contents",
       "generation" : "html",
       "page" : [{
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "index.html"
-        }],
         "nameUrl" : "index.html",
         "title" : "Accueil",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "specifications.html"
-        }],
         "nameUrl" : "specifications.html",
         "title" : "Spécifications",
         "generation" : "markdown",
         "page" : [{
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "specs-main-flux-export-archive-portabilite.html"
-          }],
           "nameUrl" : "specs-main-flux-export-archive-portabilite.html",
           "title" : "Flux Export d'Archive de Portabilité",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "specs-main-structure-archive.html"
-          }],
           "nameUrl" : "specs-main-structure-archive.html",
           "title" : "Structure de l'archive de portabilité",
           "generation" : "markdown"
         }]
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "annexes.html"
-        }],
         "nameUrl" : "annexes.html",
         "title" : "Annexes",
         "generation" : "markdown",
         "page" : [{
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "annexe-securite.html"
-          }],
           "nameUrl" : "annexe-securite.html",
           "title" : "Sécurité",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "annexe-references.html"
-          }],
           "nameUrl" : "annexe-references.html",
           "title" : "Références",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "annexe-downloads.html"
-          }],
           "nameUrl" : "annexe-downloads.html",
           "title" : "Téléchargements et usages",
           "generation" : "markdown"
         }]
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "change-log.html"
-        }],
         "nameUrl" : "change-log.html",
         "title" : "Historique des versions",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "autres_ressources.html"
-        }],
         "nameUrl" : "autres_ressources.html",
         "title" : "Autres Ressources",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "translationinfo.html"
-        }],
         "nameUrl" : "translationinfo.html",
         "title" : "Informations sur la traduction",
         "generation" : "markdown"
@@ -1418,10 +1407,6 @@
     {
       "code" : "path-resource",
       "value" : "fsh-generated/resources"
-    },
-    {
-      "code" : "path-pages",
-      "value" : "template/config"
     },
     {
       "code" : "path-pages",

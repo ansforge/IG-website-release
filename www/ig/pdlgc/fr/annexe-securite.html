@@ -3,9 +3,9 @@
 
 
 <html xml:lang="fr" xmlns="http://www.w3.org/1999/xhtml" lang="fr" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Sécurité - Portabilité des Données LGC v0.1.0-ballot</title>
+    <title>Sécurité - Portabilité des Données LGC v0.1.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -26,6 +26,7 @@
     <!-- Placeholder for child template CSS declarations -->
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -41,7 +42,7 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
 	  <script type="text/javascript" src="assets/js/prism.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
@@ -69,7 +70,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">Portabilité des Données LGC</span>
             <br/>
-            <span style="display:inline-block;">0.1.0-ballot - draft
+            <span style="display:inline-block;">0.1.0 - trial-use
 
 
 
@@ -107,7 +108,7 @@
     <a href="index.html">Accueil</a>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Spécifications
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Spécifications
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -123,7 +124,7 @@
     <a href="artifacts.html">Ressources de conformité</a>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Annexes
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Annexes
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -207,7 +208,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">This page is part of the Portabilité des données des Logiciels de Gestion de Cabinet (LGC) (v0.1.0-ballot: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://interop.esante.gouv.fr/ig/pdlgc/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the Portabilité des données des Logiciels de Gestion de Cabinet (LGC) (v0.1.0: <a data-no-external="true" href="https://confluence.hl7.org/display/HL7/HL7+Balloting" title="Standard for Trial-Use">STU</a>1) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://interop.esante.gouv.fr/ig/pdlgc/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Sécurité</h2>
   
 
@@ -227,8 +228,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#confidentialité" id="markdown-toc-confidentialité">Confidentialité</a></li>
-  <li><a href="#imputabilité" id="markdown-toc-imputabilité">Imputabilité</a></li>
-  <li><a href="#intégrité" id="markdown-toc-intégrité">Intégrité</a></li>
+  <li><a href="#imputabilité-et-intégrité" id="markdown-toc-imputabilité-et-intégrité">Imputabilité et Intégrité</a></li>
   <li><a href="#traçabilité" id="markdown-toc-traçabilité">Traçabilité</a></li>
 </ul>
 
@@ -259,9 +259,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>* L'ANSSI met à disposition le Référentiel Général de Sécurité et le guide des mécanismes cryptographiques qui précisent le cadre à suivre (protocoles et algorithmes de chiffrement sécurisés).</p>
 
-<h3 id="imputabilité">Imputabilité</h3>
+<h3 id="imputabilité-et-intégrité">Imputabilité et Intégrité</h3>
 
-<p>L'imputabilité du dépôt des documents est obtenue par une signature électronique de type XAdES utilisant un certificat de signature émis par l'IGC Santé exploitée par l'Agence du Numérique en Santé, conformément au référentiel « Force probante des documents de santé » de l'ANS. Cette signature est contenue dans le document SIGN.XML à la racine de l'archive de portabilité.</p>
+<p>L'imputabilité du dépôt des documents est obtenue par une signature électronique de type XAdES utilisant un certificat de signature émis par l'IGC Santé exploitée par l'Agence du Numérique en Santé, conformément au référentiel « Force probante des documents de santé » de l'ANS. Cette signature est contenue dans le document <code class="language-plaintext highlighter-rouge">SIGN.XML</code> à la racine de l'archive de portabilité.</p>
 
 <p>La signature porte sur la liste des archives Patient et Transverse incluses dans l'archive de portabilité. Les éléments signés sont l'ensemble des hash des archives, référencés par leur identifiant, associé à l'identifiant du <code class="language-plaintext highlighter-rouge">MANIFEST.XML</code> de l'archive de Portabilité.</p>
 
@@ -270,8 +270,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p>Le document comportant la signature du lot de soumission est un document XML auquel sont associées des métadonnées permettant son indexation.</p>
 
 <p>Note de mise en œuvre : l'IGC Santé ne figure pas à ce jour sur la liste de confiance de l'ANSSI établie au titre du règlement (UE) n° 910/2014. Les signatures ainsi produites sont reconnues et opposables au sein de l'écosystème numérique santé français ; toutefois, les outils de vérification grand public (lecteurs PDF, navigateurs, suites bureautiques) peuvent, par défaut, ne pas reconnaître le certificat de signature. Les systèmes cibles mettant en œuvre ce volet veilleront à intégrer la vérification de cette signature dans leur chaîne de confiance ou à en informer les utilisateurs.</p>
-
-<h3 id="intégrité">Intégrité</h3>
 
 <p>Le contrôle d'intégrité peut être assuré par le même mécanisme que le mécanisme servant à l'imputabilité (signature électronique de type XAdES utilisant un certificat de signature émis par l'IGC Santé, conformément au référentiel « Force probante des documents de santé » de l'ANS.</p>
 
@@ -327,10 +325,10 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
           IG © 2020+ <a style="color:var(--footer-hyperlink-text-color)" href="https://esante.gouv.fr">Agence du Numérique en Santé (ANS) - 2-10 Rue d&#39;Oradour-sur-Glane, 75015 Paris</a>.  
-          Le package ans.fr.pdlgc#0.1.0-ballot est basé sur <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Le package ans.fr.pdlgc#0.1.0 est basé sur <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Date de génération : 
-  <span title="2026-10-20 16:45:00 +0000">
-    2026-10-20
+  <span title="2026-12-18 11:19:00 +0000">
+    2026-12-18
   </span>
 
           <br/>

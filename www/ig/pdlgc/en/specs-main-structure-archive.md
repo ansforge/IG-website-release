@@ -1,4 +1,4 @@
-# Structure de l'archive de portabilité - Portabilité des Données LGC v0.1.0-ballot
+# Structure de l'archive de portabilité - Portabilité des Données LGC v0.1.0
 
 ## Structure de l'archive de portabilité
 
@@ -21,6 +21,10 @@ Représentation graphique de la structure de l'archive de portabilité
 
 
 ### Conventions d'écritures des répertoires et des fichiers
+
+**Format d'encodage des fichiers**
+
+Le format d'encodage des fichiers doit être `UTF-8`.
 
 **Format de nommage pour les fichiers et répertoire des lots de soumission (`SUBSET`) des archives XDM**
 
@@ -199,7 +203,7 @@ Arborescence :
 
 #### SIGN.XML de l'archive de portabilité
 
-Le fichier `SIGN.XML`, positionné à la racine de l'archive de portabilité, contient la signature électronique de l'archive conformément au format XAdES. Il garantit l'intégrité de l'ensemble des fichiers de données LGC constituant l'archive et permet de vérifier l'identité du signataire ainsi que l'imputabilité de la production de l'archive. Les fichiers à vocation documentaire (README, documentation technique, schémas, exemples, etc.) ne sont pas couverts par la signature électronique.
+Le fichier `SIGN.XML`, positionné à la racine de l'archive de portabilité, contient la signature électronique de l'archive conformément au format XAdES. Il garantit l'intégrité de l'ensemble des fichiers constituant l'archive et permet de vérifier l'identité du signataire ainsi que l'imputabilité de la production de l'archive. Les fichiers à vocation documentaire (README, documentation technique, schémas, exemples, etc.) ne sont pas couverts par la signature électronique.
 
 Le fichier est destiné à être traité automatiquement par le système destinataire lors de l'import de l'archive.
 

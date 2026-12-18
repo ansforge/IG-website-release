@@ -1,4 +1,4 @@
-# LGC émetteur - JSON Representation - Portabilité des Données LGC v0.1.0-ballot
+# LGC émetteur - JSON Representation - Portabilité des Données LGC v0.1.0
 
 ## : LGC émetteur
 

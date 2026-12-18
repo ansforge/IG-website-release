@@ -1,4 +1,4 @@
-#  - Portabilité des Données LGC v0.1.0-ballot
+#  - Portabilité des Données LGC v0.1.0
 
 ## ActorDefinition: PDLGC Destinataire - Change History
 

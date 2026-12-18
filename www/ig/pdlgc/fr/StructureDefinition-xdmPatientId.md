@@ -1,4 +1,4 @@
-# XDM PatientId - Portabilité des Données LGC v0.1.0-ballot
+# XDM PatientId - Portabilité des Données LGC v0.1.0
 
 ## Modèle logique: XDM PatientId 
 
@@ -6,7 +6,7 @@
 
 * Utilise ce/t/te Modèle logique: [PDLGC Manifest](StructureDefinition-pdlgcManifest.md), [XDM DocumentEntry](StructureDefinition-xdmDocumentEntry.md) and [XDM SubmissionSet](StructureDefinition-xdmSubmissionSet.md)
 
-Vous pouvez également vérifier [les usages dans le FHIR IG Statistics](https://packages2.fhir.org/xig/ans.fr.pdlgc|current/StructureDefinition/xdmPatientId)
+Vous pouvez également vérifier [les usages dans le FHIR IG Statistics](https://packages2.fhir.org/xig/resource/ans.fr.pdlgc|current/StructureDefinition/StructureDefinition-xdmPatientId.json)
 
 ### Vues formelles du contenu du profil
 
@@ -42,11 +42,11 @@ Autres représentations du profil : [CSV](../StructureDefinition-xdmPatientId.cs
   "resourceType" : "StructureDefinition",
   "id" : "xdmPatientId",
   "url" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/xdmPatientId",
-  "version" : "0.1.0-ballot",
+  "version" : "0.1.0",
   "name" : "XDMPatientId",
   "title" : "XDM PatientId",
-  "status" : "draft",
-  "date" : "2026-10-20T16:45:13+00:00",
+  "status" : "active",
+  "date" : "2026-12-18T11:19:14+00:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "contact" : [{
     "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
@@ -85,7 +85,7 @@ Autres représentations du profil : [CSV](../StructureDefinition-xdmPatientId.cs
       "max" : "1",
       "type" : [{
         "code" : "string",
-        "profile" : ["https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/patId|0.1.0-ballot"]
+        "profile" : ["https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/patId|0.1.0"]
       }]
     },
     {

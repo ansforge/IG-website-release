@@ -1,4 +1,4 @@
-# PDLGC Archive Portabilite - Portabilité des Données LGC v0.1.0-ballot
+# PDLGC Archive Portabilite - Portabilité des Données LGC v0.1.0
 
 ## Modèle logique: PDLGC Archive Portabilite 
 
@@ -6,7 +6,7 @@
 
 * Ce/t/te Modèle logique n'est utilisé/e par aucun autre profil dans ce guide d'implémentation
 
-Vous pouvez également vérifier [les usages dans le FHIR IG Statistics](https://packages2.fhir.org/xig/ans.fr.pdlgc|current/StructureDefinition/pdlgcArchivePortabilite)
+Vous pouvez également vérifier [les usages dans le FHIR IG Statistics](https://packages2.fhir.org/xig/resource/ans.fr.pdlgc|current/StructureDefinition/StructureDefinition-pdlgcArchivePortabilite.json)
 
 ### Vues formelles du contenu du profil
 
@@ -42,11 +42,11 @@ Autres représentations du profil : [CSV](../StructureDefinition-pdlgcArchivePor
   "resourceType" : "StructureDefinition",
   "id" : "pdlgcArchivePortabilite",
   "url" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/pdlgcArchivePortabilite",
-  "version" : "0.1.0-ballot",
+  "version" : "0.1.0",
   "name" : "PDLGCArchivePortabilite",
   "title" : "PDLGC Archive Portabilite",
   "status" : "draft",
-  "date" : "2026-10-20T16:45:13+00:00",
+  "date" : "2026-12-18T11:19:14+00:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "contact" : [{
     "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",

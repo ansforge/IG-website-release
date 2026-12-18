@@ -1,4 +1,4 @@
-# Références - Portabilité des Données LGC v0.1.0-ballot
+# Références - Portabilité des Données LGC v0.1.0
 
 ## Références
 

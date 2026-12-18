@@ -1,4 +1,4 @@
-# PDLGC Readme - Portabilité des Données LGC v0.1.0-ballot
+# PDLGC Readme - Portabilité des Données LGC v0.1.0
 
 ## Logical Model: PDLGC Readme 
 
@@ -25,11 +25,11 @@ Other representations of profile: [CSV](../StructureDefinition-pdlgcReadme.csv),
   "resourceType" : "StructureDefinition",
   "id" : "pdlgcReadme",
   "url" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/pdlgcReadme",
-  "version" : "0.1.0-ballot",
+  "version" : "0.1.0",
   "name" : "PDLGCReadme",
   "title" : "PDLGC Readme",
-  "status" : "draft",
-  "date" : "2026-10-20T16:45:13+00:00",
+  "status" : "active",
+  "date" : "2026-12-18T11:19:14+00:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "contact" : [{
     "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",

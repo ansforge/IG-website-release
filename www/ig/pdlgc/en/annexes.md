@@ -1,4 +1,4 @@
-# Annexes - Portabilité des Données LGC v0.1.0-ballot
+# Annexes - Portabilité des Données LGC v0.1.0
 
 ## Annexes
 

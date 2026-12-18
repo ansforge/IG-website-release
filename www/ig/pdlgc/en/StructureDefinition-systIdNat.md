@@ -1,4 +1,4 @@
-# SystIdNat - Portabilité des Données LGC v0.1.0-ballot
+# SystIdNat - Portabilité des Données LGC v0.1.0
 
 ## Data Type Profile: SystIdNat 
 
@@ -25,11 +25,11 @@ Other representations of profile: [CSV](../StructureDefinition-systIdNat.csv), [
   "resourceType" : "StructureDefinition",
   "id" : "systIdNat",
   "url" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/systIdNat",
-  "version" : "0.1.0-ballot",
+  "version" : "0.1.0",
   "name" : "SystIdNat",
   "title" : "SystIdNat",
-  "status" : "draft",
-  "date" : "2026-10-20T16:45:13+00:00",
+  "status" : "active",
+  "date" : "2026-12-18T11:19:14+00:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "contact" : [{
     "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
@@ -61,7 +61,7 @@ Other representations of profile: [CSV](../StructureDefinition-systIdNat.csv), [
         "severity" : "error",
         "human" : "Le numéro PSIdNat doit être un entier commençant par 0, 1, 3, 4, 5, 6 ou 8",
         "expression" : "$this.matches('^(0|3|4|5|6)\\d*$')",
-        "source" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/systIdNat|0.1.0-ballot"
+        "source" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/systIdNat|0.1.0"
       }]
     }]
   }

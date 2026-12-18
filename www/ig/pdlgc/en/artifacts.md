@@ -1,4 +1,4 @@
-# Artifacts Summary - Portabilité des Données LGC v0.1.0-ballot
+# Artifacts Summary - Portabilité des Données LGC v0.1.0
 
 ## Artifacts Summary
 

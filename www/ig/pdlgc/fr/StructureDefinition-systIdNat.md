@@ -1,4 +1,4 @@
-# SystIdNat - Portabilité des Données LGC v0.1.0-ballot
+# SystIdNat - Portabilité des Données LGC v0.1.0
 
 ## Profil du type de données: SystIdNat 
 
@@ -6,7 +6,7 @@
 
 * Utilise ce/t/te Profil de type primitif: [XDM ActorSystem](StructureDefinition-xdmActorSystem.md)
 
-Vous pouvez également vérifier [les usages dans le FHIR IG Statistics](https://packages2.fhir.org/xig/ans.fr.pdlgc|current/StructureDefinition/systIdNat)
+Vous pouvez également vérifier [les usages dans le FHIR IG Statistics](https://packages2.fhir.org/xig/resource/ans.fr.pdlgc|current/StructureDefinition/StructureDefinition-systIdNat.json)
 
 ### Vues formelles du contenu du profil
 
@@ -57,11 +57,11 @@ Autres représentations du profil : [CSV](../StructureDefinition-systIdNat.csv),
   "resourceType" : "StructureDefinition",
   "id" : "systIdNat",
   "url" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/systIdNat",
-  "version" : "0.1.0-ballot",
+  "version" : "0.1.0",
   "name" : "SystIdNat",
   "title" : "SystIdNat",
-  "status" : "draft",
-  "date" : "2026-10-20T16:45:13+00:00",
+  "status" : "active",
+  "date" : "2026-12-18T11:19:14+00:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "contact" : [{
     "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
@@ -93,7 +93,7 @@ Autres représentations du profil : [CSV](../StructureDefinition-systIdNat.csv),
         "severity" : "error",
         "human" : "Le numéro PSIdNat doit être un entier commençant par 0, 1, 3, 4, 5, 6 ou 8",
         "expression" : "$this.matches('^(0|3|4|5|6)\\d*$')",
-        "source" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/systIdNat|0.1.0-ballot"
+        "source" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/systIdNat|0.1.0"
       }]
     }]
   }

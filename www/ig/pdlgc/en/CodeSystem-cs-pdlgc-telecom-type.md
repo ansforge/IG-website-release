@@ -1,4 +1,4 @@
-# Type de moyen de communication - Portabilité des Données LGC v0.1.0-ballot
+# Type de moyen de communication - Portabilité des Données LGC v0.1.0
 
 ## CodeSystem: Type de moyen de communication 
 
@@ -22,12 +22,12 @@ This Code system is referenced in the definition of the following value sets:
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem|4.0.1"]
   },
   "url" : "https://interop.esante.gouv.fr/ig/pdlgc/CodeSystem/cs-pdlgc-telecom-type",
-  "version" : "0.1.0-ballot",
+  "version" : "0.1.0",
   "name" : "CS_PDLGC_TelecomType",
   "title" : "Type de moyen de communication",
-  "status" : "draft",
+  "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-20T16:45:13+00:00",
+  "date" : "2026-12-18T11:19:14+00:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "contact" : [{
     "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",

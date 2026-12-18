@@ -1,4 +1,4 @@
-# XDM DocumentEntry - Portabilité des Données LGC v0.1.0-ballot
+# XDM DocumentEntry - Portabilité des Données LGC v0.1.0
 
 ## Logical Model: XDM DocumentEntry 
 
@@ -25,11 +25,11 @@ Other representations of profile: [CSV](../StructureDefinition-xdmDocumentEntry.
   "resourceType" : "StructureDefinition",
   "id" : "xdmDocumentEntry",
   "url" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/xdmDocumentEntry",
-  "version" : "0.1.0-ballot",
+  "version" : "0.1.0",
   "name" : "XDMDocumentEntry",
   "title" : "XDM DocumentEntry",
-  "status" : "draft",
-  "date" : "2026-10-20T16:45:13+00:00",
+  "status" : "active",
+  "date" : "2026-12-18T11:19:14+00:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "contact" : [{
     "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
@@ -448,7 +448,7 @@ Other representations of profile: [CSV](../StructureDefinition-xdmDocumentEntry.
       }],
       "binding" : {
         "strength" : "preferred",
-        "valueSet" : "https://mos.esante.gouv.fr/NOS/JDV_J07-XdsTypeCode-CISIS/FHIR/JDV-J07-XdsTypeCode-CISIS|20260629120000"
+        "valueSet" : "https://interop.esante.gouv.fr/ig/pdlgc/ValueSet/JDV-TypeCode-Etendu-Portabilite|0.1.0"
       }
     },
     {

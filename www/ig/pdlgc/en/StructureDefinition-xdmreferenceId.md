@@ -1,4 +1,4 @@
-# XDM referenceIdList - Portabilité des Données LGC v0.1.0-ballot
+# XDM referenceIdList - Portabilité des Données LGC v0.1.0
 
 ## Logical Model: XDM referenceIdList 
 
@@ -25,11 +25,11 @@ Other representations of profile: [CSV](../StructureDefinition-xdmreferenceId.cs
   "resourceType" : "StructureDefinition",
   "id" : "xdmreferenceId",
   "url" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/xdmreferenceId",
-  "version" : "0.1.0-ballot",
+  "version" : "0.1.0",
   "name" : "XDMReferenceId",
   "title" : "XDM referenceIdList",
-  "status" : "draft",
-  "date" : "2026-10-20T16:45:13+00:00",
+  "status" : "active",
+  "date" : "2026-12-18T11:19:14+00:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "contact" : [{
     "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",

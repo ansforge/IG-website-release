@@ -1,4 +1,4 @@
-# LGC Destinataire - XML Representation - Portabilité des Données LGC v0.1.0-ballot
+# LGC Destinataire - XML Representation - Portabilité des Données LGC v0.1.0
 
 ## : LGC Destinataire
 

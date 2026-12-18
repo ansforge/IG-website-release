@@ -1,4 +1,4 @@
-# PDLGC Archive Patient - Portabilité des Données LGC v0.1.0-ballot
+# PDLGC Archive Patient - Portabilité des Données LGC v0.1.0
 
 ## Logical Model: PDLGC Archive Patient 
 
@@ -25,11 +25,11 @@ Other representations of profile: [CSV](../StructureDefinition-pdlgcArchivePatie
   "resourceType" : "StructureDefinition",
   "id" : "pdlgcArchivePatient",
   "url" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/pdlgcArchivePatient",
-  "version" : "0.1.0-ballot",
+  "version" : "0.1.0",
   "name" : "PDLGCArchivePatient",
   "title" : "PDLGC Archive Patient",
   "status" : "draft",
-  "date" : "2026-10-20T16:45:13+00:00",
+  "date" : "2026-12-18T11:19:14+00:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "contact" : [{
     "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",

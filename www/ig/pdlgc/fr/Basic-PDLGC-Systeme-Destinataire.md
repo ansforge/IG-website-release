@@ -14,7 +14,7 @@
   },
   {
     "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ActorDefinition.version",
-    "valueString" : "0.1.0-ballot"
+    "valueString" : "0.1.0"
   },
   {
     "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ActorDefinition.name",
@@ -34,7 +34,7 @@
   },
   {
     "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ActorDefinition.date",
-    "valueDateTime" : "2026-10-20T16:45:13+00:00"
+    "valueDateTime" : "2026-12-18T11:19:14+00:00"
   },
   {
     "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ActorDefinition.publisher",

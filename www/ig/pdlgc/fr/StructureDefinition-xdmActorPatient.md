@@ -1,4 +1,4 @@
-# XDM ActorPatient - Portabilité des Données LGC v0.1.0-ballot
+# XDM ActorPatient - Portabilité des Données LGC v0.1.0
 
 ## Modèle logique: XDM ActorPatient 
 
@@ -6,7 +6,7 @@
 
 * Utilise ce/t/te Modèle logique: [XDM Author](StructureDefinition-xdmAuthor.md) and [XDM DocumentEntry](StructureDefinition-xdmDocumentEntry.md)
 
-Vous pouvez également vérifier [les usages dans le FHIR IG Statistics](https://packages2.fhir.org/xig/ans.fr.pdlgc|current/StructureDefinition/xdmActorPatient)
+Vous pouvez également vérifier [les usages dans le FHIR IG Statistics](https://packages2.fhir.org/xig/resource/ans.fr.pdlgc|current/StructureDefinition/StructureDefinition-xdmActorPatient.json)
 
 ### Vues formelles du contenu du profil
 
@@ -54,11 +54,11 @@ Autres représentations du profil : [CSV](../StructureDefinition-xdmActorPatient
     "valueCode" : "can-be-target"
   }],
   "url" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/xdmActorPatient",
-  "version" : "0.1.0-ballot",
+  "version" : "0.1.0",
   "name" : "XDMActorPatient",
   "title" : "XDM ActorPatient",
-  "status" : "draft",
-  "date" : "2026-10-20T16:45:13+00:00",
+  "status" : "active",
+  "date" : "2026-12-18T11:19:14+00:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "contact" : [{
     "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
@@ -85,7 +85,7 @@ Autres représentations du profil : [CSV](../StructureDefinition-xdmActorPatient
   "kind" : "logical",
   "abstract" : false,
   "type" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/xdmActorPatient",
-  "baseDefinition" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/xdmActorXdsCore|0.1.0-ballot",
+  "baseDefinition" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/xdmActorXdsCore|0.1.0",
   "derivation" : "specialization",
   "differential" : {
     "element" : [{
@@ -100,7 +100,7 @@ Autres représentations du profil : [CSV](../StructureDefinition-xdmActorPatient
       "short" : "Identifiant du patient. Le matricule INS du patient, tel que défini dans le cadre juridique, est à utiliser prioritairement. À défaut, un autre identifiant (ex : IPP du système émetteur) peut être utilisé.",
       "type" : [{
         "code" : "string",
-        "profile" : ["https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/patId|0.1.0-ballot"]
+        "profile" : ["https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/patId|0.1.0"]
       }],
       "example" : [{
         "label" : "General",
@@ -137,7 +137,7 @@ Autres représentations du profil : [CSV](../StructureDefinition-xdmActorPatient
         "severity" : "error",
         "human" : "XCN.13 doit valoir 'NH' ou 'PI'",
         "expression" : "xcn13 = 'NH' or xcn13 = 'PI'",
-        "source" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/xdmActorPatient|0.1.0-ballot"
+        "source" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/xdmActorPatient|0.1.0"
       }]
     }]
   }

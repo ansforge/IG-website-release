@@ -7,19 +7,19 @@ function Redirect($url)
 
 $accept = $_SERVER['HTTP_ACCEPT'];
 if (strpos($accept, 'application/json+fhir') !== false)
-  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0-ballot/StructureDefinition-xdmAuthorSubmissionSet.json2');
+  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0/StructureDefinition-xdmAuthorSubmissionSet.json2');
 elseif (strpos($accept, 'application/fhir+json') !== false)
-  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0-ballot/StructureDefinition-xdmAuthorSubmissionSet.json1');
+  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0/StructureDefinition-xdmAuthorSubmissionSet.json1');
 elseif (strpos($accept, 'json') !== false)
-  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0-ballot/StructureDefinition-xdmAuthorSubmissionSet.json');
+  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0/StructureDefinition-xdmAuthorSubmissionSet.json');
 elseif (strpos($accept, 'application/xml+fhir') !== false)
-  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0-ballot/StructureDefinition-xdmAuthorSubmissionSet.xml2');
+  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0/StructureDefinition-xdmAuthorSubmissionSet.xml2');
 elseif (strpos($accept, 'application/fhir+xml') !== false)
-  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0-ballot/StructureDefinition-xdmAuthorSubmissionSet.xml1');
+  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0/StructureDefinition-xdmAuthorSubmissionSet.xml1');
 elseif (strpos($accept, 'html') !== false)
-  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0-ballot/StructureDefinition-xdmAuthorSubmissionSet.html');
+  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0/StructureDefinition-xdmAuthorSubmissionSet.html');
 else 
-  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0-ballot/StructureDefinition-xdmAuthorSubmissionSet.xml');
+  Redirect('https://interop.esante.gouv.fr/ig/pdlgc/0.1.0/StructureDefinition-xdmAuthorSubmissionSet.xml');
 ?>
     
 You should not be seeing this page. If you do, PHP has failed badly.

@@ -1,4 +1,4 @@
-# XDM AuthorInstitution - Portabilité des Données LGC v0.1.0-ballot
+# XDM AuthorInstitution - Portabilité des Données LGC v0.1.0
 
 ## Modèle logique: XDM AuthorInstitution 
 
@@ -6,7 +6,7 @@
 
 * Utilise ce/t/te Modèle logique: [PDLGC SoftwareVendor](StructureDefinition-pdlgcSoftwareVendor.md) and [XDM Author](StructureDefinition-xdmAuthor.md)
 
-Vous pouvez également vérifier [les usages dans le FHIR IG Statistics](https://packages2.fhir.org/xig/ans.fr.pdlgc|current/StructureDefinition/xdmAuthorInstitution)
+Vous pouvez également vérifier [les usages dans le FHIR IG Statistics](https://packages2.fhir.org/xig/resource/ans.fr.pdlgc|current/StructureDefinition/StructureDefinition-xdmAuthorInstitution.json)
 
 ### Vues formelles du contenu du profil
 
@@ -42,11 +42,11 @@ Autres représentations du profil : [CSV](../StructureDefinition-xdmAuthorInstit
   "resourceType" : "StructureDefinition",
   "id" : "xdmAuthorInstitution",
   "url" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/xdmAuthorInstitution",
-  "version" : "0.1.0-ballot",
+  "version" : "0.1.0",
   "name" : "XDMAuthorInstitution",
   "title" : "XDM AuthorInstitution",
-  "status" : "draft",
-  "date" : "2026-10-20T16:45:13+00:00",
+  "status" : "active",
+  "date" : "2026-12-18T11:19:14+00:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "contact" : [{
     "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
@@ -247,7 +247,7 @@ Autres représentations du profil : [CSV](../StructureDefinition-xdmAuthorInstit
       "max" : "1",
       "type" : [{
         "code" : "string",
-        "profile" : ["https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/structIdNat|0.1.0-ballot"]
+        "profile" : ["https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/structIdNat|0.1.0"]
       }],
       "mapping" : [{
         "identity" : "AuthorInstitutionCDA",

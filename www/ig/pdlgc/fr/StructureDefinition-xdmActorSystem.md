@@ -1,4 +1,4 @@
-# XDM ActorSystem - Portabilité des Données LGC v0.1.0-ballot
+# XDM ActorSystem - Portabilité des Données LGC v0.1.0
 
 ## Modèle logique: XDM ActorSystem 
 
@@ -6,7 +6,7 @@
 
 * Utilise ce/t/te Modèle logique: [PDLGC Author](StructureDefinition-pdlgcAuthor.md), [XDM Author](StructureDefinition-xdmAuthor.md) and [XDM DocumentEntry](StructureDefinition-xdmDocumentEntry.md)
 
-Vous pouvez également vérifier [les usages dans le FHIR IG Statistics](https://packages2.fhir.org/xig/ans.fr.pdlgc|current/StructureDefinition/xdmActorSystem)
+Vous pouvez également vérifier [les usages dans le FHIR IG Statistics](https://packages2.fhir.org/xig/resource/ans.fr.pdlgc|current/StructureDefinition/StructureDefinition-xdmActorSystem.json)
 
 ### Vues formelles du contenu du profil
 
@@ -46,11 +46,11 @@ Autres représentations du profil : [CSV](../StructureDefinition-xdmActorSystem.
   "resourceType" : "StructureDefinition",
   "id" : "xdmActorSystem",
   "url" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/xdmActorSystem",
-  "version" : "0.1.0-ballot",
+  "version" : "0.1.0",
   "name" : "XDMActorSystem",
   "title" : "XDM ActorSystem",
-  "status" : "draft",
-  "date" : "2026-10-20T16:45:13+00:00",
+  "status" : "active",
+  "date" : "2026-12-18T11:19:14+00:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "contact" : [{
     "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
@@ -77,7 +77,7 @@ Autres représentations du profil : [CSV](../StructureDefinition-xdmActorSystem.
   "kind" : "logical",
   "abstract" : false,
   "type" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/xdmActorSystem",
-  "baseDefinition" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/xdmActorXdsCore|0.1.0-ballot",
+  "baseDefinition" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/xdmActorXdsCore|0.1.0",
   "derivation" : "specialization",
   "differential" : {
     "element" : [{
@@ -91,7 +91,7 @@ Autres représentations du profil : [CSV](../StructureDefinition-xdmActorSystem.
       "path" : "xdmActorSystem.xcn1",
       "type" : [{
         "code" : "string",
-        "profile" : ["https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/systIdNat|0.1.0-ballot"]
+        "profile" : ["https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/systIdNat|0.1.0"]
       }],
       "example" : [{
         "label" : "système avec un identifiant interne dans une structure de santé FINESS",

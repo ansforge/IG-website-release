@@ -1,4 +1,4 @@
-# PDLGC Manifest - Portabilité des Données LGC v0.1.0-ballot
+# PDLGC Manifest - Portabilité des Données LGC v0.1.0
 
 ## Logical Model: PDLGC Manifest 
 
@@ -25,11 +25,11 @@ Other representations of profile: [CSV](../StructureDefinition-pdlgcManifest.csv
   "resourceType" : "StructureDefinition",
   "id" : "pdlgcManifest",
   "url" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/pdlgcManifest",
-  "version" : "0.1.0-ballot",
+  "version" : "0.1.0",
   "name" : "PDLGCManifest",
   "title" : "PDLGC Manifest",
-  "status" : "draft",
-  "date" : "2026-10-20T16:45:13+00:00",
+  "status" : "active",
+  "date" : "2026-12-18T11:19:14+00:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "contact" : [{
     "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
@@ -82,7 +82,7 @@ Other representations of profile: [CSV](../StructureDefinition-pdlgcManifest.csv
       }],
       "binding" : {
         "strength" : "required",
-        "valueSet" : "https://interop.esante.gouv.fr/ig/pdlgc/ValueSet/vs-pdlgc-export-type|0.1.0-ballot"
+        "valueSet" : "https://interop.esante.gouv.fr/ig/pdlgc/ValueSet/vs-pdlgc-export-type|0.1.0"
       }
     },
     {
@@ -119,7 +119,7 @@ Other representations of profile: [CSV](../StructureDefinition-pdlgcManifest.csv
       }],
       "binding" : {
         "strength" : "required",
-        "valueSet" : "https://interop.esante.gouv.fr/ig/pdlgc/ValueSet/vs-pdlgc-export-status|0.1.0-ballot"
+        "valueSet" : "https://interop.esante.gouv.fr/ig/pdlgc/ValueSet/vs-pdlgc-export-status|0.1.0"
       }
     },
     {
@@ -211,7 +211,7 @@ Other representations of profile: [CSV](../StructureDefinition-pdlgcManifest.csv
         "severity" : "error",
         "human" : "Le patientId est obligatoire si et seulement si l'archive est de type PATIENT (absent pour une archive TRANSVERSE)",
         "expression" : "(type = 'PATIENT') = patientId.exists()",
-        "source" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/pdlgcManifest|0.1.0-ballot"
+        "source" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/pdlgcManifest|0.1.0"
       }]
     },
     {
@@ -237,7 +237,7 @@ Other representations of profile: [CSV](../StructureDefinition-pdlgcManifest.csv
       }],
       "binding" : {
         "strength" : "required",
-        "valueSet" : "https://interop.esante.gouv.fr/ig/pdlgc/ValueSet/vs-pdlgc-archive-type|0.1.0-ballot"
+        "valueSet" : "https://interop.esante.gouv.fr/ig/pdlgc/ValueSet/vs-pdlgc-archive-type|0.1.0"
       }
     },
     {
@@ -249,6 +249,76 @@ Other representations of profile: [CSV](../StructureDefinition-pdlgcManifest.csv
       "max" : "1",
       "type" : [{
         "code" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/xdmPatientId"
+      }]
+    },
+    {
+      "id" : "pdlgcManifest.archives.archive.identity",
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/xml-name",
+        "valueString" : "PatientIdentity"
+      }],
+      "path" : "pdlgcManifest.archives.archive.identity",
+      "short" : "Traits d'identité du patient au sens de l'INS, présents uniquement pour une archive de type PATIENT. Permettent l'identification directe du patient sans intervention d'un LGC.",
+      "definition" : "Traits d'identité du patient au sens de l'INS, présents uniquement pour une archive de type PATIENT. Permettent l'identification directe du patient sans intervention d'un LGC.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "BackboneElement"
+      }]
+    },
+    {
+      "id" : "pdlgcManifest.archives.archive.identity.birthName",
+      "path" : "pdlgcManifest.archives.archive.identity.birthName",
+      "short" : "Nom de naissance",
+      "definition" : "Nom de naissance",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "string"
+      }]
+    },
+    {
+      "id" : "pdlgcManifest.archives.archive.identity.birthGivenName",
+      "path" : "pdlgcManifest.archives.archive.identity.birthGivenName",
+      "short" : "Liste ordonnées des prénoms de naissance, le premier item est le prénom de l'acte de naissance",
+      "definition" : "Liste ordonnées des prénoms de naissance, le premier item est le prénom de l'acte de naissance",
+      "min" : 0,
+      "max" : "*",
+      "type" : [{
+        "code" : "string"
+      }]
+    },
+    {
+      "id" : "pdlgcManifest.archives.archive.identity.gender",
+      "path" : "pdlgcManifest.archives.archive.identity.gender",
+      "short" : "Sexe administratif",
+      "definition" : "Sexe administratif",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "code"
+      }]
+    },
+    {
+      "id" : "pdlgcManifest.archives.archive.identity.birthDate",
+      "path" : "pdlgcManifest.archives.archive.identity.birthDate",
+      "short" : "Date de naissance",
+      "definition" : "Date de naissance",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "date"
+      }]
+    },
+    {
+      "id" : "pdlgcManifest.archives.archive.identity.birthPlaceCode",
+      "path" : "pdlgcManifest.archives.archive.identity.birthPlaceCode",
+      "short" : "Commune de naissance de la personne. Code officiel géographique (COG) de la commune.",
+      "definition" : "Commune de naissance de la personne. Code officiel géographique (COG) de la commune.",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "code"
       }]
     },
     {

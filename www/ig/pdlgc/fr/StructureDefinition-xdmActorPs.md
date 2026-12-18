@@ -1,4 +1,4 @@
-# XDM ActorPS - Portabilité des Données LGC v0.1.0-ballot
+# XDM ActorPS - Portabilité des Données LGC v0.1.0
 
 ## Modèle logique: XDM ActorPS 
 
@@ -6,7 +6,7 @@
 
 * Utilise ce/t/te Modèle logique: [XDM Author](StructureDefinition-xdmAuthor.md) and [XDM DocumentEntry](StructureDefinition-xdmDocumentEntry.md)
 
-Vous pouvez également vérifier [les usages dans le FHIR IG Statistics](https://packages2.fhir.org/xig/ans.fr.pdlgc|current/StructureDefinition/xdmActorPs)
+Vous pouvez également vérifier [les usages dans le FHIR IG Statistics](https://packages2.fhir.org/xig/resource/ans.fr.pdlgc|current/StructureDefinition/StructureDefinition-xdmActorPs.json)
 
 ### Vues formelles du contenu du profil
 
@@ -50,11 +50,11 @@ Autres représentations du profil : [CSV](../StructureDefinition-xdmActorPs.csv)
     "valueCode" : "can-be-target"
   }],
   "url" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/xdmActorPs",
-  "version" : "0.1.0-ballot",
+  "version" : "0.1.0",
   "name" : "XDMActorPS",
   "title" : "XDM ActorPS",
-  "status" : "draft",
-  "date" : "2026-10-20T16:45:13+00:00",
+  "status" : "active",
+  "date" : "2026-12-18T11:19:14+00:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "contact" : [{
     "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
@@ -81,7 +81,7 @@ Autres représentations du profil : [CSV](../StructureDefinition-xdmActorPs.csv)
   "kind" : "logical",
   "abstract" : false,
   "type" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/xdmActorPs",
-  "baseDefinition" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/xdmActorXdsCore|0.1.0-ballot",
+  "baseDefinition" : "https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/xdmActorXdsCore|0.1.0",
   "derivation" : "specialization",
   "differential" : {
     "element" : [{
@@ -95,7 +95,7 @@ Autres représentations du profil : [CSV](../StructureDefinition-xdmActorPs.csv)
       "path" : "xdmActorPs.xcn1",
       "type" : [{
         "code" : "string",
-        "profile" : ["https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/psIdNat|0.1.0-ballot"]
+        "profile" : ["https://interop.esante.gouv.fr/ig/pdlgc/StructureDefinition/psIdNat|0.1.0"]
       }],
       "example" : [{
         "label" : "Professionnel avec un identifiant national RPPS (préfixe 8)",

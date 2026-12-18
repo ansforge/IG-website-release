@@ -1,4 +1,4 @@
-# Téléchargements et usages - Portabilité des Données LGC v0.1.0-ballot
+# Téléchargements et usages - Portabilité des Données LGC v0.1.0
 
 ## Téléchargements et usages
 

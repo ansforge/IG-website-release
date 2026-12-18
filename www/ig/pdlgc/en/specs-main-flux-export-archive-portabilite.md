@@ -1,4 +1,4 @@
-# Flux Export d'Archive de Portabilité - Portabilité des Données LGC v0.1.0-ballot
+# Flux Export d'Archive de Portabilité - Portabilité des Données LGC v0.1.0
 
 ## Flux Export d'Archive de Portabilité
 
@@ -89,18 +89,19 @@ Les données du périmètre pivot, telles que définies en annexe 1 du **Référ
 
 Les formats standardisés DOIVENT être privilégiés pour les données destinées à être intégrées par le système destinatiare, lorsqu'ils sont nativement utilisés ou disponibles au sein du système émetteur. Lorsqu'un document existe dans un format standardisé, **il DOIT être exporté dans la version et le format dans laquelle il a été produit ou reçu, sans obligation de conversion vers une version plus récente des spécifications**. La documentation d'export doit préciser la version des spécifications ayant présidé à la production de chaque type de document.
 
-**En complément des formats structurés détaillés ci-dessous, et destinés à être intégrés par le LGC destinataire, tous les documents du dossier patient DOIVENT être exportés dans un format de consultation de type PDF/A-1**. Cette représentation vise à garantir l’accès et la consultation des informations exportées, y compris en l’absence d’un logiciel capable d’exploiter les formats structurés associés.
+**En complément des formats structurés détaillés ci-dessous, et destinés à être intégrés par le LGC destinataire, tous les documents du dossier patient DOIVENT être exportés dans un format de consultation de type PDF (de préférence PDF/A-1).** Cette représentation vise à garantir l'accès et la consultation des informations exportées, y compris en l'absence d'un logiciel capable d'exploiter les formats structurés associés.
 
 Une archive XDM Patient doit par conséquent contenir :
 
 * un lot de soumission (SUBSET) contenant un ou plusieurs documents structurés ;
-* les mêmes documents médicaux au format PDF/A-1
+* les mêmes documents médicaux au format PDF (de préférence PDF/A-1).
 
 | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Identification et données administratives patient | Patient | *  Format interop opposable :  CDA R2 Niveau 3
 * *Format cible européen (non requis à date) : FHIR*
- | *  Format opposable : PDF/A-1
+ | *  Format prioritaire : PDF/A-1
+*  Alternative : PDF standard
  | * Spécifications opposables :[Volet de Synthèse Médicale](https://esante.gouv.fr/volet-synthese-medicale) (CI-SIS)
  | Identité, INS qualifiée, coordonnées, professionnels de santé associés,... |
 | Données médicales | Patient | *  Format interop opposable : CDA R2 Niveau 3
@@ -115,7 +116,7 @@ Une archive XDM Patient doit par conséquent contenir :
 | Données de biologie | Patient | * Format opposable : Tout format structuré documenté
 * Format interop prioritaire : CDA R2 Niveau 1 ou Niveau 3
 * Alternative : Autre format structuré (JSON, XML,...)
- | * Terminologie obligatoire : LOINC
+ | * De préférence selon la terminologie LOINC
 * Spécifications prioritaires pour un format CDA R2 Niveau 3 : [Volet CR-BIO](https://esante.gouv.fr/volet-cr-bio-compte-rendu-dexamens-de-biologie-medicale)
  |  | |
 | Clinique – Notes de consultation | Patient | * Format opposable : Tout format structuré documenté (JSON, XML,...)
