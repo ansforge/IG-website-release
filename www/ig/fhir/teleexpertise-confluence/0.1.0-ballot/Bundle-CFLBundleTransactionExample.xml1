@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Bundle xmlns="http://hl7.org/fhir">
+  <id value="CFLBundleTransactionExample"/>
+  <type value="transaction"/>
+  <entry>
+    <fullUrl value="urn:uuid:11111111-1111-4111-8111-111111111111"/>
+    <resource>
+      <Patient>
+        <id value="CFLPatientExample"/>
+        <meta>
+          <profile value="https://interop.esante.gouv.fr/ig/fhir/teleexpertise-confluence/StructureDefinition/cfl-patient"/>
+        </meta>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><div xml:lang="fr" lang="fr"><hr/><p><b>French</b></p><hr/><a name="Patient_CFLPatientExample"> </a><p class="res-header-id"><b>Narratif généré : Patient CFLPatientExample</b></p><a name="CFLPatientExample"> </a><a name="hcCFLPatientExample"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-cfl-patient.html">CFL Patient Profile</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Pierre DURAND (official) Male, Date de Naissance :2020-12-25 ( NIR définitif: 123456789012244 (use: official))</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="Statut de naissance multiple connu du patient">Naissance Multiple :</td><td colspan="3">1</td></tr><tr><td style="background-color: #f3f5da" title="Moyens de contacter le Patient">Coordonnées</td><td colspan="3">null Bordeaux </td></tr><tr><td style="background-color: #f3f5da" title="The registered place of birth of the patient. A sytem may use the address.text if they don't store the birthPlace address in discrete elements."><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-patient-birthPlace.html">Patient Birth Place</a></td><td colspan="3"></td></tr><tr><td style="background-color: #f3f5da" title="Précision sur le degré de fiabilité de l'identité du patient (si provisoire, validé... avec la justification : quelle type de pièce d'identité ?) accompagné de la méthode de collection.
+Reliabilility of the patient's identity">FR Core Patient Ident Reliability Extension:</td><td colspan="3"><ul><li>identityStatus: <a href="https://hl7.fr/ig/fhir/core/2.2.0/CodeSystem-fr-core-cs-v2-0445.html#fr-core-cs-v2-0445-VALI">FR Core CodeSystem v2-0445: VALI</a> (Identité validée)</li></ul></td></tr></table></div></div>
+        </text>
+        <extension url="http://hl7.org/fhir/StructureDefinition/patient-birthPlace">
+          <valueAddress>
+            <extension url="https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-address-insee-code">
+              <valueCoding>
+                <system value="https://mos.esante.gouv.fr/NOS/TRE_R13-CommuneOM/FHIR/TRE-R13-CommuneOM"/>
+                <code value="33063"/>
+                <display value="Bordeaux"/>
+              </valueCoding>
+            </extension>
+          </valueAddress>
+        </extension>
+        <extension url="https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-identity-reliability">
+          <extension url="identityStatus">
+            <valueCoding>
+              <system value="https://hl7.fr/ig/fhir/core/CodeSystem/fr-core-cs-v2-0445"/>
+              <code value="VALI"/>
+            </valueCoding>
+          </extension>
+        </extension>
+        <identifier>
+          <use value="official"/>
+          <type>
+            <coding>
+              <system value="https://hl7.fr/ig/fhir/core/CodeSystem/fr-core-cs-v2-0203"/>
+              <code value="INS-NIR"/>
+            </coding>
+          </type>
+          <system value="urn:oid:1.2.250.1.213.1.4.8"/>
+          <value value="123456789012244"/>
+        </identifier>
+        <name>
+          <extension url="https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-patient-birth-list-given-name">
+            <valueString value="Pierre Yves Romain"/>
+          </extension>
+          <use value="official"/>
+          <family value="DURAND"/>
+          <given value="Pierre"/>
+        </name>
+        <gender value="male"/>
+        <birthDate value="2020-12-25"/>
+        <address>
+          <line>
+            <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-streetName">
+              <valueString value="rue Sainte Catherine"/>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-houseNumber">
+              <valueString value="17"/>
+            </extension>
+          </line>
+          <city value="Bordeaux"/>
+        </address>
+        <multipleBirthInteger value="1"/>
+      </Patient>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Patient"/>
+    </request>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:22222222-2222-4222-8222-222222222222"/>
+    <resource>
+      <Practitioner>
+        <id value="CFLPractitionerRequerantExample"/>
+        <meta>
+          <profile value="https://interop.esante.gouv.fr/ig/fhir/teleexpertise-confluence/StructureDefinition/cfl-practitioner"/>
+        </meta>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><div xml:lang="fr" lang="fr"><hr/><p><b>French</b></p><hr/><a name="Practitioner_CFLPractitionerRequerantExample"> </a><p class="res-header-id"><b>Narratif généré : Praticien CFLPractitionerRequerantExample</b></p><a name="CFLPractitionerRequerantExample"> </a><a name="hcCFLPractitionerRequerantExample"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-cfl-practitioner.html">CFL Practitioner Profile</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Bruce WAYNE (N° RPPS: 10001389462 (use: official))</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="L'enregistrement est actif">Actif :</td><td colspan="3">true</td></tr><tr><td style="background-color: #f3f5da" title="Ways to contact the Practitioner">Coordonnées</td><td colspan="3"><a href="mailto:bruce.wayne@chsf.mssante.fr">bruce.wayne@chsf.mssante.fr</a></td></tr><tr><td style="background-color: #f3f5da" title="Certification, licensure, or training pertaining to the provision of care">Qualification:</td><td colspan="3"><span title="Codes :{https://mos.esante.gouv.fr/NOS/TRE_R04-TypeSavoirFaire/FHIR/TRE-R04-TypeSavoirFaire S}, {https://mos.esante.gouv.fr/NOS/TRE_R38-SpecialiteOrdinale/FHIR/TRE-R38-SpecialiteOrdinale SM26}">Spécialité ordinale</span></td></tr></table></div></div>
+        </text>
+        <identifier>
+          <use value="official"/>
+          <type>
+            <coding>
+              <system value="https://hl7.fr/ig/fhir/core/CodeSystem/fr-core-cs-v2-0203"/>
+              <code value="RPPS"/>
+            </coding>
+          </type>
+          <system value="https://rpps.esante.gouv.fr"/>
+          <value value="10001389462"/>
+        </identifier>
+        <active value="true"/>
+        <name>
+          <text value="Bruce WAYNE"/>
+          <family value="WAYNE"/>
+          <given value="Bruce"/>
+        </name>
+        <telecom>
+          <extension url="https://hl7.fr/ig/fhir/core/StructureDefinition/fr-core-contact-point-email-type">
+            <valueCoding>
+              <system value="https://mos.esante.gouv.fr/NOS/TRE_R256-TypeMessagerie/FHIR/TRE-R256-TypeMessagerie"/>
+              <code value="MSSANTE"/>
+            </valueCoding>
+          </extension>
+          <system value="email"/>
+          <value value="bruce.wayne@chsf.mssante.fr"/>
+        </telecom>
+        <qualification>
+          <code>
+            <coding>
+              <system value="https://mos.esante.gouv.fr/NOS/TRE_R04-TypeSavoirFaire/FHIR/TRE-R04-TypeSavoirFaire"/>
+              <code value="S"/>
+            </coding>
+            <coding>
+              <system value="https://mos.esante.gouv.fr/NOS/TRE_R38-SpecialiteOrdinale/FHIR/TRE-R38-SpecialiteOrdinale"/>
+              <code value="SM26"/>
+            </coding>
+          </code>
+        </qualification>
+      </Practitioner>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Practitioner"/>
+    </request>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:33333333-3333-4333-8333-333333333333"/>
+    <resource>
+      <Organization>
+        <id value="CFLOrganizationRequerantExample"/>
+        <meta>
+          <profile value="https://interop.esante.gouv.fr/ig/fhir/teleexpertise-confluence/StructureDefinition/cfl-organization"/>
+        </meta>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><div xml:lang="fr" lang="fr"><hr/><p><b>French</b></p><hr/><a name="Organization_CFLOrganizationRequerantExample"> </a><p class="res-header-id"><b>Narratif généré : Organisation CFLOrganizationRequerantExample</b></p><a name="CFLOrganizationRequerantExample"> </a><a name="hcCFLOrganizationRequerantExample"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-cfl-organization.html">CFL Organization Profile</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Cabinet du Dr Wayne (Identifiant interne: 10001389462001 (use: official))</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="L'enregistrement est actif">Actif :</td><td colspan="3">true</td></tr><tr><td style="background-color: #f3f5da" title="Ways to contact the organization">Coordonnées</td><td colspan="3">null Bordeaux </td></tr></table></div></div>
+        </text>
+        <identifier>
+          <use value="official"/>
+          <type>
+            <coding>
+              <system value="https://hl7.fr/ig/fhir/core/CodeSystem/fr-core-cs-v2-0203"/>
+              <code value="INTRN"/>
+            </coding>
+          </type>
+          <system value="https://rppsrang.esante.gouv.fr"/>
+          <value value="10001389462001"/>
+        </identifier>
+        <active value="true"/>
+        <name value="Cabinet du Dr Wayne"/>
+        <address>
+          <line>
+            <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-streetNameBase">
+              <valueString value="Villeneuve"/>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-streetNameType">
+              <valueString value="R"/>
+            </extension>
+          </line>
+          <city value="Bordeaux"/>
+        </address>
+      </Organization>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Organization"/>
+    </request>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:44444444-4444-4444-8444-444444444444"/>
+    <resource>
+      <PractitionerRole>
+        <id value="CFLPractitionerRoleRequerantExample"/>
+        <meta>
+          <profile value="https://interop.esante.gouv.fr/ig/fhir/teleexpertise-confluence/StructureDefinition/cfl-practitioner-role"/>
+        </meta>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><div xml:lang="fr" lang="fr"><hr/><p><b>French</b></p><hr/><a name="PractitionerRole_CFLPractitionerRoleRequerantExample"> </a><p class="res-header-id"><b>Narratif généré : PractitionerRole CFLPractitionerRoleRequerantExample</b></p><a name="CFLPractitionerRoleRequerantExample"> </a><a name="hcCFLPractitionerRoleRequerantExample"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-cfl-practitioner-role.html">CFL PractitionerRole Profile</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Bruce WAYNE (N° RPPS: 10001389462 (use: official)): Activité de soin et de pharmacie, Titulaire de cabinet, Libéral, indépendant, artisan, commerçant at Cabinet du Dr Wayne (Identifiant interne: 10001389462001 (use: official)) (https://www.ameli.fr#101319082 (use: official))</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="L'enregistrement est actif">Actif :</td><td colspan="3">true</td></tr><tr><td style="background-color: #f3f5da" title="The practitioner who is able to provide the services in this role">Practitioner:</td><td colspan="3"><a href="Practitioner-CFLPractitionerRequerantExample.html">Bruce WAYNE (N° RPPS: 10001389462 (use: official))</a></td></tr><tr><td style="background-color: #f3f5da" title="The organization where the practitioner performs the roles">Organization:</td><td colspan="3"><a href="Organization-CFLOrganizationRequerantExample.html">Cabinet du Dr Wayne (Identifiant interne: 10001389462001 (use: official))</a></td></tr><tr><td style="background-color: #f3f5da" title="Roles which this practitioner is authorized to perform for the organization">Role:</td><td colspan="3"><ul><li><span title="Codes :{https://mos.esante.gouv.fr/NOS/TRE_R22-GenreActivite/FHIR/TRE-R22-GenreActivite GENR01}">Activité de soin et de pharmacie</span></li><li><span title="Codes :{https://mos.esante.gouv.fr/NOS/TRE_R21-Fonction/FHIR/TRE-R21-Fonction FON-01}">Titulaire de cabinet</span></li><li><span title="Codes :{https://mos.esante.gouv.fr/NOS/TRE_R23-ModeExercice/FHIR/TRE-R23-ModeExercice L}">Libéral, indépendant, artisan, commerçant</span></li></ul></td></tr></table></div></div>
+        </text>
+        <identifier>
+          <use value="official"/>
+          <system value="https://www.ameli.fr"/>
+          <value value="101319082"/>
+        </identifier>
+        <active value="true"/>
+        <practitioner>
+          <reference value="Practitioner/CFLPractitionerRequerantExample"/>
+          <type value="Practitioner"/>
+        </practitioner>
+        <organization>
+          <reference value="Organization/CFLOrganizationRequerantExample"/>
+          <type value="Organization"/>
+        </organization>
+        <code>
+          <coding>
+            <system value="https://mos.esante.gouv.fr/NOS/TRE_R22-GenreActivite/FHIR/TRE-R22-GenreActivite"/>
+            <code value="GENR01"/>
+            <display value="Activité de soin et de pharmacie"/>
+          </coding>
+        </code>
+        <code>
+          <coding>
+            <system value="https://mos.esante.gouv.fr/NOS/TRE_R21-Fonction/FHIR/TRE-R21-Fonction"/>
+            <code value="FON-01"/>
+            <display value="Titulaire de cabinet"/>
+          </coding>
+        </code>
+        <code>
+          <coding>
+            <system value="https://mos.esante.gouv.fr/NOS/TRE_R23-ModeExercice/FHIR/TRE-R23-ModeExercice"/>
+            <code value="L"/>
+            <display value="Libéral, indépendant, artisan, commerçant"/>
+          </coding>
+        </code>
+      </PractitionerRole>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="PractitionerRole"/>
+    </request>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:66666666-6666-4666-8666-666666666666"/>
+    <resource>
+      <ServiceRequest>
+        <id value="CFLServiceRequestRequerantExample"/>
+        <meta>
+          <profile value="https://interop.esante.gouv.fr/ig/fhir/teleexpertise-confluence/StructureDefinition/cfl-service-request-requerant"/>
+        </meta>
+        <text>
+          <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><div xml:lang="fr" lang="fr"><hr/><p><b>French</b></p><hr/><a name="ServiceRequest_CFLServiceRequestRequerantExample"> </a><p class="res-header-id"><b>Narratif généré : DemandeService CFLServiceRequestRequerantExample</b></p><a name="CFLServiceRequestRequerantExample"> </a><a name="hcCFLServiceRequestRequerantExample"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-cfl-service-request-requerant.html">CFL ServiceRequest Requerant Profile</a></p></div><p><b>Patient Consent</b>: true</p><p><b>identifier</b>: 8ac3a9f7-0416-4801-88e0-8db454b4fc80</p><p><b>status</b>: Draft</p><p><b>intent</b>: Proposal</p><p><b>subject</b>: <a href="Patient-CFLPatientExample.html">Pierre DURAND (official) Male, Date de Naissance :2020-12-25 ( NIR définitif: 123456789012244 (use: official))</a></p><p><b>authoredOn</b>: 2026-09-29</p><p><b>requester</b>: <a href="PractitionerRole-CFLPractitionerRoleRequerantExample.html">Bruce WAYNE (N° RPPS: 10001389462 (use: official)): Activité de soin et de pharmacie, Titulaire de cabinet, Libéral, indépendant, artisan, commerçant at Cabinet du Dr Wayne (Identifiant interne: 10001389462001 (use: official)) (https://www.ameli.fr#101319082 (use: official))</a></p></div></div>
+        </text>
+        <extension url="https://interop.esante.gouv.fr/ig/fhir/teleexpertise-confluence/StructureDefinition/patient-consent">
+          <valueBoolean value="true"/>
+        </extension>
+        <identifier>
+          <value value="8ac3a9f7-0416-4801-88e0-8db454b4fc80"/>
+        </identifier>
+        <status value="draft"/>
+        <intent value="proposal"/>
+        <subject>
+          <reference value="Patient/CFLPatientExample"/>
+          <type value="Patient"/>
+        </subject>
+        <authoredOn value="2026-09-29"/>
+        <requester>
+          <reference value="PractitionerRole/CFLPractitionerRoleRequerantExample"/>
+          <type value="PractitionerRole"/>
+        </requester>
+      </ServiceRequest>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="ServiceRequest"/>
+    </request>
+  </entry>
+</Bundle>
